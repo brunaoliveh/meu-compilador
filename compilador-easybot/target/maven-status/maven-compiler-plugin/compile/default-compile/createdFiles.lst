@@ -1,0 +1,6 @@
+br\edu\easybot\App.class
+br\edu\easybot\Token.class
+br\edu\easybot\Parser.class
+br\edu\easybot\Scanner$Regra.class
+br\edu\easybot\Gerador.class
+br\edu\easybot\Scanner.class

@@ -1,0 +1,7 @@
+PROGRAMA TesteControle
+INICIO
+    VAR x : NUMERO;
+    ENQUANTO (x > 10) FACA
+        MOVER (10, 20) VEL 5;
+    FIM_ENQUANTO
+FIM
